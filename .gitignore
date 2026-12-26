@@ -1,0 +1,24 @@
+# Python & uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Model weights & voice packs (ukuran besar, disimpan lokal)
+models/
+*.onnx
+*.bin
+
+# Hasil render & file sementara
+output/
+*.tmp
+*.crdownload
+*.part
+*.log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+ 
+# Aset musik latar besar, disimpan lokal saja 
+assets/*.wav 

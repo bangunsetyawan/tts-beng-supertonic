@@ -1,0 +1,8 @@
+[project]
+name = "supertonic-beng"
+version = "0.1.0"
+description = "Studio voice-over lokal offline Bahasa Indonesia berbasis Supertonic 3 ONNX"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "supertonic>=1.3.1",
+]
